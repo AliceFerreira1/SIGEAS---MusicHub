@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": 1764041268915,
+      "nome": "Admin",
+      "email": "admin@musichub.com",
+      "senha": "123456",
+      "tipo": "Admin"
+    },
+    {
+      "id": 1764041292959,
+      "nome": "Alice Ferreira",
+      "email": "lice170707@gmail.com",
+      "senha": "00000",
+      "tipo": "User"
+    }
+  ],
+  "musics": [
+    {
+      "id": 1764041464836,
+      "nome": "7 rings",
+      "artista": "Ariana Grande",
+      "link": "https://youtu.be/QYh6mYIJG2Y?si=PDOyW3NXYX8Mm3Z0"
+    },
+    {
+      "id": 1764041560600,
+      "nome": "Work",
+      "artista": "Rihanna",
+      "link": "https://youtu.be/HL1UzIK-flA?si=m4pw0oLjvoCJGIeX"
+    }
+  ],
+  "favorites": {}
+}
